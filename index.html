@@ -1,0 +1,1599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daily Record</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Signika+Negative:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- SKIP TO MAIN -->
+  <div class="skip-to-main-wrapper">
+    <a class="skip-to-main-link" href="#main-content">Skip to main content</a>
+  </div>
+ 
+  <!-- HEADER -->
+  <header class="site-header" data-testid="header">
+    <!-- WRAPPER -->
+    <div class="header-primary-row site-container"> 
+        <div class="logo-and-burger-container">
+            <!-- BURGER -->
+            <button
+            class="burger-wrapper"
+            aria-controls="mobile-nav"
+            aria-expanded="false"
+            aria-haspopup="menu"
+            aria-label="Hamburger menu"
+            type="button"
+            id="burger-btn"
+            >
+            <div class="burger-menu" data-testid="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            </button>
+        
+            <!-- LOGO -->
+            <a
+            class="logo-link"
+            href="#"
+            aria-label="Go to the homepage"
+            title="Go to the homepage"
+            >
+            <h1 class="seo-heading">
+                <img
+                class="masthead"
+                src="https://placehold.co/120x60"
+                alt="Daily Record logo"
+                width="120"
+                height="60"
+                loading="eager"
+                >
+            </h1>
+            </a>
+        </div>
+    
+        <!-- PRIMARY NAV -->
+        <nav class="primary-nav" id="primary-header-nav" data-testid="primary-header-nav">
+            <ul class="navbar-list">
+                <li class="nav-item"><a class="nav-link" href="#">NEWS</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">FOOTBALL</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">TV &amp; CELEBS</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">LIFE</a></li>
+
+                <li class="nav-item nav-item--more">
+                    <button
+                        class="nav-link nav-link--more"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                        aria-controls="more-curtain"
+                        id="more-btn"
+                        type="button"
+                    >
+                        MORE
+                        <span class="nav-arrow-icon" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        </span>
+                    </button>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- CONTAINER LOGIN / SUBSCRIBE -->
+        <div class="subscribe-login-wrapper">
+            <!-- PREMIUM / SUBSCRIBE BUTTON -->
+            <div class="subscribe-cta">
+                <a href="#" class="subscribe-icon" aria-label="Subscribe to premium membership">
+                    <img src="https://placehold.co/40x40" alt="subscribe icon">
+                </a>
+                <button class="subscribe-btn" type="button">SUBSCRIBE</button>
+            </div>        
+    
+            <!-- AVATAR / LOGIN BUTTON -->
+            <button
+            class="avatar-container"
+            aria-label="User Avatar - redirects to sign in and sign up"
+            data-testid="avatar"
+            id="avatar-btn"
+            type="button"
+            >
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path opacity="0.16" d="M24.7499 24.7499H15.2499C12.3813 24.7499 9.95815 26.6571 9.1792 29.2726C11.7927 32.3196 15.6709 34.25 19.9999 34.25C24.329 34.25 28.2072 32.3196 30.8207 29.2726C30.0417 26.6571 27.6185 24.7499 24.7499 24.7499Z" fill="white"/>
+                <path d="M34.25 20C34.25 22.9401 33.3596 25.6723 31.8337 27.9415C29.2751 31.7465 24.9299 34.25 20 34.25C15.0701 34.25 10.7249 31.7465 8.16631 27.9415C6.64042 25.6723 5.75 22.9401 5.75 20C5.75 12.1299 12.1299 5.75 20 5.75C27.8701 5.75 34.25 12.1299 34.25 20Z" stroke="white" stroke-width="3.16667"/>
+                <path d="M23.1667 15.25C23.1667 16.9989 21.7489 18.4167 20 18.4167C18.2511 18.4167 16.8334 16.9989 16.8334 15.25C16.8334 13.5011 18.2511 12.0833 20 12.0833C21.7489 12.0833 23.1667 13.5011 23.1667 15.25Z" stroke="white" stroke-width="3.16667"/>
+                <path d="M24.7499 24.7499H15.2499C12.3813 24.7499 9.95815 26.6571 9.1792 29.2726C11.7927 32.3196 15.6709 34.25 19.9999 34.25C24.329 34.25 28.2072 32.3196 30.8207 29.2726C30.0417 26.6571 27.6185 24.7499 24.7499 24.7499Z" stroke="white" stroke-width="3.16667"/>
+            </svg>
+            <div id="auth-ui-modal" aria-label="Log in to your account" data-testid="auth-ui-modal" hidden></div>
+            </button>
+        </div>
+
+        <!-- MORE CURTAIN -->
+        <nav class="more-curtain" id="more-curtain" data-testid="more-curtain" hidden>
+            <div class="more-curtain_content-wrapper">
+            
+                <div class="more-curtain-column" data-section="news">
+                    <p class="more-curtain-title"><a href="#">NEWS &#10140;</a></p>
+                    <ul>
+                        <li><a href="#">LINK 1</a></li>
+                        <li><a href="#">LINK 2</a></li>
+                        <li><a href="#">LINK 3</a></li>
+                        <li><a href="#">LINK 4</a></li>
+                        <li><a href="#">LINK 5</a></li>
+                        <li><a href="#">LINK 6</a></li>
+                        <li><a href="#">LINK 7</a></li>
+                        <li><a href="#">LINK 8</a></li>
+                        <li><a href="#">LINK 9</a></li>
+                        <li><a href="#">LINK 10</a></li>
+                        <li><a href="#">LINK 11</a></li>
+                        <li><a href="#">LINK 12</a></li>
+                        <li><a href="#">LINK 13</a></li>
+                    </ul>
+                </div>
+            
+                <div class="more-curtain-column" data-section="sport">
+                    <p class="more-curtain-title"><a href="#">SPORT &#10140;</a></p>
+                    <ul>
+                        <li><a href="#">LINK 1</a></li>
+                        <li><a href="#">LINK 2</a></li>
+                        <li><a href="#">LINK 3</a></li>
+                        <li><a href="#">LINK 4</a></li>
+                        <li><a href="#">LINK 5</a></li>
+                        <li><a href="#">LINK 6</a></li>
+                        <li><a href="#">LINK 7</a></li>
+                        <li><a href="#">LINK 8</a></li>
+                        <li><a href="#">LINK 9</a></li>
+                        <li><a href="#">LINK 10</a></li>
+                        <li><a href="#">LINK 11</a></li>
+                        <li><a href="#">LINK 12</a></li>
+                        <li><a href="#">LINK 13</a></li>
+                    </ul>
+                </div>
+            
+                <div class="more-curtain-column" data-section="tv-celebs">
+                    <p class="more-curtain-title"><a href="#">TV &amp; CELEBS &#10140;</a></p>
+                    <ul>
+                        <li><a href="#">LINK 1</a></li>
+                        <li><a href="#">LINK 2</a></li>
+                        <li><a href="#">LINK 3</a></li>
+                        <li><a href="#">LINK 4</a></li>
+                        <li><a href="#">LINK 5</a></li>
+                    </ul>
+                    <p class="more-curtain-title"><a href="#">SCOTLAND NOW &#10140;</a></p>
+                    <p class="more-curtain-title"><a href="#">IN YOUR AREA &#10140;</a></p>
+                    <p class="more-curtain-title"><a href="#">ONLINE GAMES &#10140;</a></p>
+                    <ul>
+                        <li><a href="#">LINK 1</a></li>
+                        <li><a href="#">LINK 2</a></li>
+                        <li><a href="#">LINK 3</a></li>
+                        <li><a href="#">LINK 4</a></li>
+                    </ul>
+                </div>
+            
+                <div class="more-curtain-column" data-section="life">
+                    <p class="more-curtain-title"><a href="#">LIFE &#10140;</a></p>
+                    <ul>
+                        <li><a href="#">LINK 1</a></li>
+                        <li><a href="#">LINK 2</a></li>
+                        <li><a href="#">LINK 3</a></li>
+                        <li><a href="#">LINK 4</a></li>
+                        <li><a href="#">LINK 5</a></li>
+                        <li><a href="#">LINK 6</a></li>
+                        <li><a href="#">LINK 7</a></li>
+                        <li><a href="#">LINK 8</a></li>
+                        <li><a href="#">LINK 9</a></li>
+                    </ul>
+                </div>
+            
+                <div class="more-curtain-footer">
+                    <div class="more-curtain-socials">
+                        <ul class="more-curtain-social-icons-list">
+                            <li>
+                                <a href="#" aria-label="Social 1">
+                                    <img src="https://placehold.co/36x36" alt="social icon 1">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Social 2">
+                                    <img src="https://placehold.co/36x36" alt="social icon 2">
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#" aria-label="Social 3">
+                                    <img src="https://placehold.co/36x36" alt="social icon 3">
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <button class="more-curtain-close" id="more-close-btn" type="button">CLOSE &#x2715;</button>
+                </div>
+            
+                </div>
+            </div>
+        </nav>
+
+    </div>
+
+    <!-- SECONDARY NAV -->
+    <div class="secondary-nav-container">
+      <nav class="secondary-nav site-container" id="secondary-navigation" data-testid="secondary-navigation">
+        <ul class="secondary-nav-list">
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">BUY A PAPER</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">ROAD RECORD</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">PROPERTY</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">NEWSLETTER SIGNUP</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">COMPETITIONS</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">CROSSWORD</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">HOROSCOPES</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">DEALS</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">FUNERAL NOTICES</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">JOBS</a></li>
+          <li class="secondary-nav-item"><a class="secondary-nav-link" href="#">ADVERTISE WITH US</a></li>
+        </ul>
+      </nav>
+    </div>
+ 
+    <!-- WEBSTRIP -->
+    <div class="webstrip-container">
+      <div class="webstrip site-container" data-testid="commercial-masthead-webstrip">
+        <!-- banner ad placeholder -->
+      </div>
+    </div>
+ 
+  </header>
+ 
+ 
+  <!-- OVERLAY: MOBILE NAV (hamburger) -->
+  <nav class="mobile-nav" id="mobile-nav" aria-hidden="true" hidden>
+    <ul class="mobile-nav-list" id="mobile-nav-list">
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-news-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">NEWS</span>
+            <span class="arrow-icon">&#10140;</span>
+          </span>
+          <span class="mobile-nav-icon" aria-hidden="true">+</span>
+        </button>
+        <ul class="mobile-nav-sub" id="mobile-news-sub" hidden>
+          <li><a href="#">LINK 1</a></li>
+          <li><a href="#">LINK 2</a></li>
+          <li><a href="#">LINK 3</a></li>
+          <li><a href="#">LINK 4</a></li>
+          <li><a href="#">LINK 5</a></li>
+          <li><a href="#">LINK 6</a></li>
+          <li><a href="#">LINK 7</a></li>
+          <li><a href="#">LINK 8</a></li>
+          <li><a href="#">LINK 9</a></li>
+          <li><a href="#">LINK 10</a></li>
+          <li><a href="#">LINK 11</a></li>
+          <li><a href="#">LINK 12</a></li>
+          <li><a href="#">LINK 13</a></li>
+        </ul>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-sport-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">SPORT</span>
+            <span class="arrow-icon">&#10140;</span>
+          </span>
+          <span class="mobile-nav-icon" aria-hidden="true">+</span>
+        </button>
+        <ul class="mobile-nav-sub" id="mobile-sport-sub" hidden>
+          <li><a href="#">LINK 1</a></li>
+          <li><a href="#">LINK 2</a></li>
+          <li><a href="#">LINK 3</a></li>
+          <li><a href="#">LINK 4</a></li>
+          <li><a href="#">LINK 5</a></li>
+          <li><a href="#">LINK 6</a></li>
+          <li><a href="#">LINK 7</a></li>
+          <li><a href="#">LINK 8</a></li>
+          <li><a href="#">LINK 9</a></li>
+          <li><a href="#">LINK 10</a></li>
+          <li><a href="#">LINK 11</a></li>
+          <li><a href="#">LINK 12</a></li>
+          <li><a href="#">LINK 13</a></li>
+        </ul>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-tv-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">TV & CELEBS </span>
+            <span class="arrow-icon">&#10140;</span>
+          </span>
+          <span class="mobile-nav-icon" aria-hidden="true">+</span>
+        </button>
+        <ul class="mobile-nav-sub" id="mobile-tv-sub" hidden>
+          <li><a href="#">LINK 1</a></li>
+          <li><a href="#">LINK 2</a></li>
+          <li><a href="#">LINK 3</a></li>
+          <li><a href="#">LINK 4</a></li>
+          <li><a href="#">LINK 5</a></li>
+        </ul>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-scotland-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">SCOTLAND NOW</span>
+          </span>
+        </button>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-area-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">IN YOUR AREA</span>
+          </span>
+        </button>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-games-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">ONLINE GAMES</span>
+            <span class="arrow-icon">&#10140;</span>
+          </span>
+          <span class="mobile-nav-icon" aria-hidden="true">+</span>
+        </button>
+        <ul class="mobile-nav-sub" id="mobile-games-sub" hidden>
+          <li><a href="#">LINK 1</a></li>
+          <li><a href="#">LINK 2</a></li>
+          <li><a href="#">LINK 3</a></li>
+          <li><a href="#">LINK 4</a></li>
+        </ul>
+      </li>
+ 
+      <li class="mobile-nav-item">
+        <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-life-sub">
+          <span class="mobile-nav-label">
+            <span class="mobile-nav-text">LIFE</span>
+            <span class="arrow-icon">&#10140;</span>
+          </span>
+          <span class="mobile-nav-icon" aria-hidden="true"></span>
+        </button>
+        <ul class="mobile-nav-sub" id="mobile-life-sub" hidden>
+          <li><a href="#">LINK 1</a></li>
+          <li><a href="#">LINK 2</a></li>
+          <li><a href="#">LINK 3</a></li>
+          <li><a href="#">LINK 4</a></li>
+          <li><a href="#">LINK 5</a></li>
+          <li><a href="#">LINK 6</a></li>
+          <li><a href="#">LINK 7</a></li>
+          <li><a href="#">LINK 8</a></li>
+          <li><a href="#">LINK 9</a></li>
+        </ul>
+      </li>
+ 
+    </ul>
+  </nav>
+
+  <main class="site-main" id="main-content">
+    <div class="container">
+
+        <!-- HERO -->
+        <section class="group-grid hero-section">
+            <div class="articles-grid">
+                                
+                <article class="card span-4 is-premium">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/900x450" alt="Main feature placeholder">
+                    </div>
+
+                    <div class="card-content">
+                        <div class="premium-badge">
+                            <span class="premium-icon">DR</span>
+                            <span>PREMIUM</span>
+                        </div>
+
+                        <h1 class="card-title main-feature-title">
+                            <a href="#">Lorem ipsum dolor sit amet consectetur adipiscing elit</a>
+                        </h1>
+
+                        <footer class="card-footer">
+                            <span class="article-category">
+                                <a href="#">CATEGORY</a>
+                            </span>
+                        </footer>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4 MAIN ARTICLES -->
+        <section class="group-grid hero-section">
+
+            <div class="articles-grid">
+
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/400x250" alt="Article 1">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce eu est varius.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+                <article class="card opinion-layout">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/400x250" alt="Article 2">
+                        <span class="image-label">OPINION</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="author-wrapper">
+                            <img src="https://placehold.co/50x50" alt="Author Photo" class="author-photo">
+                            <span class="author-name">Author Name</span>
+                        </div>
+                        <h3 class="card-title">
+                            <a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla dignissim malesuada viverra. Donec dignissim varius metus, sed condimentum nunc dictum sit amet.</a>
+                        </h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+                <article class="card is-premium">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/400x250" alt="Article 3">
+                    </div>
+                    <div class="card-content">
+                        <div class="premium-badge">
+                            <span class="premium-icon">DR</span> PREMIUM
+                        </div>
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet. Cras rutrum dapibus vestibulum.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/400x250" alt="Article 4">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- NEWS -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">NEWS</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+
+            <div class="articles-grid">
+                
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big news article 1">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big news article 2">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 3">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 4">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 5">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 6">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 7">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 8">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 9">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="news article 10">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SPORT -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">SPORT</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+
+            <div class="articles-grid">
+                
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big sport article 1">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+
+                <article class="card span-2 opinion-layout is-premium">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big sport article 2">
+                        <span class="image-label">OPINION</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="premium-badge">
+                            <span class="premium-icon">DR</span> PREMIUM
+                        </div>
+                        <div class="author-wrapper">
+                            <img src="https://placehold.co/50x50" alt="Author Photo" class="author-photo">
+                            <span class="author-name">Author Name</span>
+                        </div>
+                        <h3 class="card-title">
+                            <a href="#">Lorem ipsum dolor sit amet</a>
+                        </h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+                
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 3">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 4">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 5">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 6">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 7">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 8">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 9">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="sport article 10">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- POLITICS -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">POLITICS</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card span-4 hero-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/900x450" alt="big politics article 1">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title big-title">
+                            <a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam ultrices eu eros sit amet varius. Morbi semper ultricies dignissim. In pretium convallis eros nec efficitur.</a>
+                        </h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card opinion-layout is-premium">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="politics article 2">
+                        <span class="image-label">OPINION</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="premium-badge">
+                            <span class="premium-icon">DR</span> PREMIUM
+                        </div>
+                        <div class="author-wrapper">
+                            <img src="https://placehold.co/50x50" alt="Author Photo" class="author-photo">
+                            <span class="author-name">Author Name</span>
+                        </div>
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="politics article 3">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="politics article 4">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="politics article 5">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- LIFESTYLE -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">LIFESTYLE</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big lifestyle article 1">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big lifestyle article 2">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 3">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 4">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 5">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 6">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 7">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 8">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="lifestyle article 9">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- MONEY -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">MONEY</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card span-4 hero-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/900x450" alt="big money article 1">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title big-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">POLITICS</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="money article 2">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="money article 3">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="money article 4">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="money article 5">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- TV & CELEBS -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">TV &amp; CELEBS</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big tv & celebs article 1">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card span-2 card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/600x350" alt="big tv & celebs article 2">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 3">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 4">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 5">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 6">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 7">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 8">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="tv & celebs article 9">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- UK & WORLD NEWS -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">UK &amp; WORLD NEWS</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card span-4 hero-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/900x450" alt="big uk & world news article 1">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title big-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie. Nunc ornare mi quis justo egestas egestas.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">POLITICS</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="uk & world news article 2">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="uk & world news article 3">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="uk & world news article 4">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc ornare nulla et sem convallis, non efficitur est molestie.</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- SHOPPING -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title">
+                    <a href="#">SHOPPING</a>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <path d="M10 17L15 12L10 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg>
+                </h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="shopping article 1">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="shopping article 2">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="shopping article 3">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card card-overlay">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="shopping article 4">
+                    </div>
+                    <div class="card-content card-content--overlay">
+                        <h3 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h3>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+        </section>
+ 
+        <!-- RECENT ARTICLES -->
+        <section class="group-grid">
+            <div class="grid-header">
+                <h2 class="grid-title" style="color: black; border-left: none; padding-left: 0;">RECENT ARTICLES</h2>
+            </div>
+            <div class="articles-grid">
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 1">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 2">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 3">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 4">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 5">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 6">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 7">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+                <article class="card">
+                    <div class="card-image-wrapper">
+                        <img src="https://placehold.co/300x200" alt="recent article 8">
+                    </div>
+                    <div class="card-content">
+                        <h4 class="card-title"><a href="#">Lorem ipsum dolor sit amet</a></h4>
+                        <footer class="card-footer">
+                            <span class="article-category"><a href="#">CATEGORY</a></span>
+                        </footer>
+                    </div>
+                </article>
+ 
+            </div>
+</main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner site-container">
+
+        <ul class="primary-footer">
+            <li><a href="#">NEWS</a></li>
+            <li><a href="#">FOOTBALL</a></li>
+            <li><a href="#">TV&CELEBS</a></li>
+            <li><a href="#">LIFE</a></li>
+        </ul>
+
+        <div class="footer-social">
+            <span class="footer-social-headline">Follow Daily Record on socials:</span>
+
+            <ul class="social-icons-list">
+                <li>
+                    <a href="#" aria-label="Social 4">
+                        <img src="https://placehold.co/36x36" alt="social icon 4">
+                    </a>
+                </li>
+                <li>
+                    <a href="#" aria-label="Social 5">
+                        <img src="https://placehold.co/36x36" alt="social icon 5">
+                    </a>
+                </li>
+                <li>
+                    <a href="#" aria-label="Social 6">
+                        <img src="https://placehold.co/36x36" alt="social icon 6">
+                    </a>
+                </li>
+            </ul>
+        </div>    
+        <div class="footer-partners">
+            <img src="https://placehold.co/80x40" alt="partner logo 4">
+            <a href="#"><img src="https://placehold.co/100x40" alt="partner logo 5"></a>
+        </div>
+        <ul class="secondary-footer"> 
+            <li><a href="#">Link 1</a></li>
+            <li><a href="#">Link 2</a></li>
+            <li><a href="#">Link 3</a></li>
+            <li><a href="#">Link 4</a></li>
+            <li><a href="#">Link 5</a></li>
+            <li><a href="#">Link 6</a></li>
+            <li><a href="#">Link 7</a></li>
+            <li><a href="#">Link 8</a></li>
+            <li><a href="#">Link 9</a></li>
+            <li><a href="#">Link 10</a></li>
+            <li><a href="#">Link 11</a></li>
+            <li><a href="#">Link 12</a></li>
+            <li><a href="#">Link 13</a></li>
+            <li><a href="#">Link 14</a></li>
+            <li><a href="#">Link 15</a></li>
+            <li><a href="#">Link 16</a></li>
+            <li><a href="#">Link 17</a></li>
+            <li><a href="#">Link 18</a></li>
+            <li><a href="#">Link 19</a></li>
+            <li><a href="#">Link 20</a></li>
+            <li><a href="#">Link 21</a></li>
+            <li><a href="#">Link 22</a></li>
+            <li><a href="#">Link 23</a></li>
+            <li><a href="#">Link 24</a></li>
+            <li><a href="#">Link 25</a></li>
+            <li><a href="#">Link 26</a></li>
+            <li><a href="#">Link 27</a></li>
+            <li><a href="#">Link 28</a></li>
+            <li><a href="#">Link 29</a></li>
+            <li><a href="#">Link 30</a></li>
+            <li><a href="#">Link 31</a></li>
+            <li><a href="#">Link 32</a></li>
+            <li><a href="#">Link 33</a></li>
+            <li><a href="#">Link 34</a></li>
+            <li><a href="#">Link 35</a></li>
+        </ul>
+
+        <span class="footer-copyright">&copy; Copyright Daily Record replica</span>
+    
+    </div>
+  </footer>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        function hideOverflowingLinks() {
+            const ul = document.querySelector('.secondary-nav-list');
+            if (!ul) return; // sicurezza in caso non trovasse la nav
+            const links = ul.querySelectorAll('li');
+            
+            // Se siamo su mobile/tablet, mostra tutti i link e lascia fare al CSS
+            if (window.innerWidth <= 1024) {
+                links.forEach(link => {
+                    link.style.display = '';
+                });
+                return; 
+            }
+
+            // Solo su desktop: nascondi i link che non entrano
+            const navWidth = ul.parentElement.offsetWidth;
+            let totalWidth = 0;
+
+            links.forEach(link => {
+                link.style.display = ''; // prima mostra tutti
+                totalWidth += link.offsetWidth + 10;
+                if (totalWidth > navWidth) {
+                    link.style.display = 'none';
+                }
+            });
+        }
+
+        window.addEventListener('load', hideOverflowingLinks);
+        window.addEventListener('resize', hideOverflowingLinks);
+    
+    
+        // More curtain  
+        const moreBtn = document.getElementById('more-btn');
+        const moreCurtain = document.getElementById('more-curtain');
+        const moreCloseBtn = document.getElementById('more-close-btn');
+    
+        function openMoreCurtain() {
+            // Usiamo aria-expanded come switch principale per il CSS
+            moreBtn.setAttribute('aria-expanded', 'true');
+            moreCurtain.hidden = false;
+            // Importante: forziamo lo z-index via JS se il CSS non bastasse
+            moreCurtain.style.zIndex = "999"; 
+        }
+
+        function closeMoreCurtain() {
+            moreBtn.setAttribute('aria-expanded', 'false');
+            moreCurtain.hidden = true;
+        }
+
+        moreBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            const expanded = moreBtn.getAttribute('aria-expanded') === 'true';
+            expanded ? closeMoreCurtain() : openMoreCurtain();
+        });
+    
+        // Chiudi curtain con mouseleave
+        moreCurtain.addEventListener('mouseleave', function() {
+        closeMoreCurtain();
+        });
+        moreCloseBtn.addEventListener('click', closeMoreCurtain);
+    
+    
+        // Burger / mobile nav
+        const burgerBtn = document.getElementById('burger-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        function openMobileNav() {
+            mobileNav.hidden = false;
+            mobileNav.setAttribute('aria-hidden', 'false');
+            burgerBtn.setAttribute('aria-expanded', 'true');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMobileNav() {
+            mobileNav.hidden = true;
+            mobileNav.setAttribute('aria-hidden', 'true');
+            burgerBtn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+
+        // Event listener per il burger
+        burgerBtn.addEventListener('click', /*function*/() => {
+            /*const isExpanded = burgerBtn.getAttribute('aria-expanded') === 'true';*/
+            const expanded = burgerBtn.getAttribute('aria-expanded') === 'true';
+            expanded ? closeMobileNav() : openMobileNav();
+        });
+    
+        const mobileNavCloseBtn = document.querySelector('.mobile-nav-close');
+        if (mobileNavCloseBtn) {
+            mobileNavCloseBtn.addEventListener('click', closeMobileNav);
+        }
+    
+    
+        // Mobile nav accordion 
+        document.querySelectorAll('.mobile-nav-toggle').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            const expanded = btn.getAttribute('aria-expanded') === 'true';
+            const sub = document.getElementById(btn.getAttribute('aria-controls'));
+            const icon = btn.querySelector('.mobile-nav-icon');
+            btn.setAttribute('aria-expanded', !expanded);
+            sub.hidden = expanded;
+            icon.textContent = expanded ? '+' : '−';
+        });
+        });
+
+        // ── Copia secondary nav links in fondo al mobile nav ─────────
+        const secondaryLinks = document.querySelectorAll('.secondary-nav-link');
+        const mobileNavList = document.getElementById('mobile-nav-list');
+    
+        secondaryLinks.forEach(function(link) {
+        const li = document.createElement('li');
+        li.className = 'mobile-nav-item mobile-nav-secondary';
+        const a = document.createElement('a');
+        a.href = link.href;
+        a.textContent = link.textContent;
+        li.appendChild(a);
+        mobileNavList.appendChild(li);
+        });
+    
+    });
+  </script>
+</body>
+</html>
